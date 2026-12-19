@@ -1,8 +1,8 @@
 name: webvtt_sprites
 description: Parse WebVTT thumbnail tracks into timed sprite sheet regions and look up previews by playback time in pure Dart.
 version: 0.1.0
-repository: https://github.com/Alchemist-Aloha/StashFlow/tree/dev/packages/webvtt_sprites
-issue_tracker: https://github.com/Alchemist-Aloha/StashFlow/issues
+repository: https://github.com/Alchemist-Aloha/webvtt_sprites
+issue_tracker: https://github.com/Alchemist-Aloha/webvtt_sprites/issues
 topics:
   - webvtt
   - thumbnails
